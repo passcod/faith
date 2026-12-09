@@ -82,7 +82,7 @@ web-faith-revocation = { version = "1.0.0", path = "crates/web-faith-revocation"
 netlink-packet-core = "0.9.0"
 netlink-packet-sock-diag = { version = "0.5.0", features = ["rich_nlas"] }
 netlink-sys = "0.9.0"
-windows = { version = "0.62.2", features = [
+windows = { version = "0.101.0", features = [
     "Win32_NetworkManagement_IpHelper",
     "Win32_Networking_WinSock",
 ] }
