@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.3](https://github.com/passcod/faith/compare/web-faith-conn-tracker-v1.0.2...web-faith-conn-tracker-v1.0.3) - 2026-12-09
+
+### Fixed
+
+- *(deps)* windows 0.101
+
 ## [1.0.2](https://github.com/passcod/faith/compare/web-faith-conn-tracker-v1.0.1...web-faith-conn-tracker-v1.0.2) - 2026-11-18
 
 ### Fixed
