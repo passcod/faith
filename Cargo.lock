@@ -3135,7 +3135,7 @@ dependencies = [
 
 [[package]]
 name = "web-faith"
-version = "1.1.1"
+version = "1.1.2"
 dependencies = [
  "async-trait",
  "bon",
@@ -3186,7 +3186,7 @@ dependencies = [
 
 [[package]]
 name = "web-faith-conn-tracker"
-version = "1.0.2"
+version = "1.0.3"
 dependencies = [
  "libc",
  "moka",
