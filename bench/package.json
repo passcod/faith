@@ -11,10 +11,10 @@
 	"dependencies": {
 		"got": "^16.2.0",
 		"node-fetch": "^3.3.2",
-		"undici": "^8.12.4"
+		"undici": "^8.14.1"
 	},
 	"optionalDependencies": {
-		"node-libcurl": "^5.1.2"
+		"node-libcurl": "^5.2.0"
 	},
 	"engines": {
 		"node": ">= 22.19"
