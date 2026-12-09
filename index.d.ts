@@ -433,7 +433,7 @@ export interface AgentCacheOptions {
    *
    * Default: `"default"`.
    */
-  mode?: RequestCacheMode
+  mode?: CacheMode
   /**
    * If `cache.store: "disk"`, then this is the path at which the cache data is. Must be writeable.
    *

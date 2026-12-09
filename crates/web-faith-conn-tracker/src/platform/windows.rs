@@ -163,10 +163,10 @@ fn struct_as_bytes_mut<T>(s: &mut T) -> &mut [u8] {
 
 fn enable_estats_for_row4(row: &MIB_TCPROW2) {
 	let rw_data = TCP_ESTATS_DATA_RW_v0 {
-		EnableCollection: true,
+		EnableCollection: 1,
 	};
 	let rw_snd = TCP_ESTATS_SND_CONG_RW_v0 {
-		EnableCollection: true,
+		EnableCollection: 1,
 	};
 	let rw_bw = TCP_ESTATS_BANDWIDTH_RW_v0 {
 		EnableCollectionOutbound: TcpBoolOptEnabled,
@@ -200,10 +200,10 @@ fn enable_estats_for_row4(row: &MIB_TCPROW2) {
 
 fn enable_estats_for_row6(row: &MIB_TCP6ROW2) {
 	let rw_data = TCP_ESTATS_DATA_RW_v0 {
-		EnableCollection: true,
+		EnableCollection: 1,
 	};
 	let rw_snd = TCP_ESTATS_SND_CONG_RW_v0 {
-		EnableCollection: true,
+		EnableCollection: 1,
 	};
 	let rw_bw = TCP_ESTATS_BANDWIDTH_RW_v0 {
 		EnableCollectionOutbound: TcpBoolOptEnabled,
